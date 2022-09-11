@@ -21,3 +21,12 @@ Now, configure `Configure New Token` as follows:
 These values should have been defined in the environment variables you created previously.
 Once you are done, click `Get New Access Token`. Since `Authorize Using Browser` is selected, you should be redirected to the login page. Login with the account you wish to use. Once you are done, a popup requesting to redirect you back to postman should appear. If not, ensure `Popups and redirects` is enabled on the browser for the domain, `https://oauth.pstmn.io/`.
 
+### Fixing Issues
+If you are getting authentication issues when trying out the endpoints, try syncing your browser's cookies to postman. Refer to the following guides to do so:
+https://learning.postman.com/docs/sending-requests/capturing-request-data/interceptor/
+
+### References
+
+- https://www.youtube.com/watch?v=3yfHIVWddqk&t=206s
+- https://community.auth0.com/t/test-postman-and-nextjs-secure-api-endpoints/67315/7
+
